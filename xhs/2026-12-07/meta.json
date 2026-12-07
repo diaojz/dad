@@ -1,0 +1,24 @@
+{
+  "title": "没做完，写下明天从哪接",
+  "content": "爸爸在信里想起一件事。以前他开修理铺，有次下雨，我去铺子叫他吃饭。他说还差一点，我就把伞靠在门后等。他现在记得把那摊水拖掉了，倒不记得那晚到底有没有修好。写到最后，他忽然想起我进门后连书包也没放下来。\n\n我做开发也碰过这种晚上。等一条回复的时候，明知道对方大概已经下班，还是回去看了两眼。明早究竟要做什么，其实只是一小步，比如把下午的报错翻出来，先看它是哪一回操作后出现的。至于怎么修，今晚连该看的东西都还没拿齐。\n\n信里引的是 Masicampo 和 Baumeister 的一组实验：给未完成的事定个具体计划，接下来做无关任务时受到的干扰少了些。它没证明写下来就能睡得好，也不要求你今晚把整件事排明白。我愿意试试的是，给明早打开电脑的自己留一句能照做的话，省得合上以后还在脑子里找那个地方。\n\n你有没有哪件活明明要等到明天才能接，回家后还在心里过？欢迎在评论里说说，你准备给明早留哪一句。",
+  "topics": [
+    "爸爸的信",
+    "程序员",
+    "下班后",
+    "工作习惯"
+  ],
+  "images": [
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/01.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/02.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/03.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/04.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/05.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/06.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-07/07.png"
+  ],
+  "settings": {
+    "collection": "爸爸的信",
+    "original": true,
+    "ai_synthetic": true
+  }
+}
