@@ -1,0 +1,23 @@
+{
+  "title": "两袋面粉同价，哪袋更便宜？",
+  "content": "小时候有一回，我跟爸去买面粉，纸袋半路漏了。我从书包里腾出装体育鞋的塑料袋给他套。他先嫌有鞋味，走了几步，又把面粉递给我，让我兜住底。他说记得我把两只鞋夹在胳膊底下，一路催我把拖地的鞋带塞好。隔了这么多年，倒想起来那天没谢我。\n\n这封信里提到的标价办法，有一份资料可以查：美国国家标准与技术研究院（NIST）2025 年版《Unit Pricing Guide》。它建议商店给同类商品标统一的单位价，好让人拿不同规格的包装在同一杆秤上比。标签上要是没写，拿售价除以净重也行。注意先把单位换一样，比如都算一斤，别拿一斤的价格去对一公斤的。\n\n我爸后来没回店里换。他说下回自己会翻袋子，我妈说这袋包馄饨已经够了。两句话挨着看挺好：算清差在哪儿，买多少还是看自己家吃多少。你家哪样东西一买小包就很快用完？评论区说说，我也想看看各家常备的都是什么。",
+  "topics": [
+    "爸爸的信",
+    "生活经验",
+    "超市购物",
+    "家庭开支"
+  ],
+  "images": [
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-14/01.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-14/02.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-14/03.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-14/04.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-14/05.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-14/06.png"
+  ],
+  "settings": {
+    "collection": "爸爸的信",
+    "original": true,
+    "ai_synthetic": true
+  }
+}
