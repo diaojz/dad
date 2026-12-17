@@ -1,0 +1,23 @@
+{
+  "title": "回消息前，先把这一行看完",
+  "content": "信里有一段我差点漏过去。爸说，有人拎台灯进来那回，他回来接着抄收据，把一个数抄了两遍。我在柜台里头玩算盘，看见了，指给他看。他让我把算盘放下，说别拨来拨去的。隔这么多年，他才在信里说，其实他知道我那阵根本没拨。他收摊时还看了一眼，算盘上留着我拨的样子，没动。\n\n他在信末附了一篇 Sophie Leroy 2009 年的论文。实验里，人从没做完的一件事换到另一件，注意还会留在前一件事上，后面那件也做得差些。这篇论文没试过晚回半分钟消息会怎样，也没说所有打岔都该挡住。爸写的那个办法，只是他自己想试试：对上一笔账，铅笔勾一下，再起身。\n\n我读到这儿想起自己有时正在比两段改动，一条消息来了，点开回一句。回来光标还在那里，却还得把刚才看的那两行往上翻一遍。下回碰到不急的，我想试试等那两眼看完。你手上的活，停在哪一步最容易接回来？愿意的话，在评论区讲讲你的那个停手处。",
+  "topics": [
+    "爸爸的信",
+    "程序员",
+    "工作日常",
+    "注意力"
+  ],
+  "images": [
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-17/01.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-17/02.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-17/03.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-17/04.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-17/05.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-17/06.png"
+  ],
+  "settings": {
+    "collection": "爸爸的信",
+    "original": true,
+    "ai_synthetic": true
+  }
+}
