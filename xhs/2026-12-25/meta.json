@@ -1,0 +1,22 @@
+{
+  "title": "容易认错的，摆在一起看",
+  "content": "小时候我拿了两片叶子去问爸爸。老师让我们找两样不一样的叶子，我觉得手里的差不多。他在柜台后头点零件，抬眼就说，这不一大一小吗？我把小的那片转了个头，叠在大的上面，问，那这片要是再长几天呢？他没答，只叫我别把湿叶子搁在玻璃上。\n\n这回他在信里说，那句话问得对。他还翻到一项拿画做的试验：学着认画家时，把不同画家的作品穿插着看，后来遇到没见过的画，认得反而更准。参加试验的人自己却觉得，一位一位连着看更管用。论文是 Kornell 和 Bjork 合写的，发在 2008 年。\n\n画跟报错不是一回事。我想试的是，只挑两条自己曾看混的记录，先把原来认准的那行圈出来。要是两边都有，就往下找。暂时找不出来也行，至少下次不会凭这一行就下判断。你有这样一对容易看混的东西吗？评论里说说是哪两样。",
+  "topics": [
+    "爸爸的信",
+    "程序员",
+    "学习方法"
+  ],
+  "images": [
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-25/01.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-25/02.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-25/03.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-25/04.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-25/05.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-25/06.png"
+  ],
+  "settings": {
+    "collection": "爸爸的信",
+    "original": true,
+    "ai_synthetic": true
+  }
+}
