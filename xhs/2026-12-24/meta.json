@@ -1,0 +1,24 @@
+{
+  "title": "修毛病，少做一点顺手活",
+  "content": "儿子小时候有一回在铺子里等我收摊，说鞋带老散，让我打个结。我接过来，顺手把另一只也打成死结。到家他蹲在门口，脱不下来，喊我去解。我拿缝衣针挑了半天。他问我明早还找不找得着针。后来先找着的是他妈，我把针插回了线团，差点扎着她。\n\n我没看过儿子上班时那种改动单，倒是找来一份 Google 的《Small CLs》看。里头没有要人死守多少行。说的是一份改动要自成一件事，跟改动有关的测试得放在一块。比如那只保存失败后按不动的按钮，要是非得改两处才修得好，就都留着。旁边一段代码搬去别处能好找一点，若跟修按钮无关，可以单交。\n\n我以前顺手垫个松盖子，交货时能当面掀开给人瞧。交代码的人和看代码的人未必能碰上面。那些本来一张嘴就能说清的事，隔着一份改动，人家得自己一点点猜。你替人看过哪一处改动，读到第二遍才晓得跟这趟要修的事没关系？愿意的话在评论里说说。",
+  "topics": [
+    "爸爸的信",
+    "程序员",
+    "代码审查",
+    "软件工程"
+  ],
+  "images": [
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/01.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/02.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/03.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/04.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/05.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/06.png",
+    "/Users/diaoye/.claude/scripts/dad-daily/repo/xhs/2026-12-24/07.png"
+  ],
+  "settings": {
+    "collection": "爸爸的信",
+    "original": true,
+    "ai_synthetic": true
+  }
+}
